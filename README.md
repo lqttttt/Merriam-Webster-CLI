@@ -79,22 +79,6 @@ venv/
 .vscode/
 ```
 
-将仓库推送到 GitHub（简要提示）
-
-- 使用 gh（GitHub CLI，推荐）可以一条命令创建并推送仓库：
-
-  gh repo create your-github-username/mw-dictionary --public --source=. --remote=origin --push
-
-- 或者在 GitHub 网站上创建仓库，然后把本地仓库的 origin 指向远程并推送：
-
-  git init
-  git add .
-  git commit -m "Initial commit"
-  git branch -M main
-  git remote add origin https://github.com/your-github-username/mw-dictionary.git
-  git push -u origin main
-
-示例 README、贡献与许可证
 
 欢迎添加更详细的使用说明、单元测试或贡献指南。默认可采用 MIT 许可证或其他你偏好的开源许可证。
 
